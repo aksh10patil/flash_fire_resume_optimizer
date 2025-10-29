@@ -1,0 +1,17 @@
+{
+  "name": "resume-optimizer-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "13.4.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "socket.io-client": "^4.7.1",
+    "diff": "^5.1.0",
+    "axios": "^1.4.0"
+  }
+}
